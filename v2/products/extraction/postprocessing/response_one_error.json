@@ -1,0 +1,179 @@
+{
+  "inference": {
+    "id": "6bac0f11-a136-4ba3-b9ba-bb402b4b1ed0",
+    "job": {
+      "id": "6bac0f11-a136-4ba3-b9ba-bb402b4b1ed0"
+    },
+    "model": {
+      "id": "12345678-1234-1234-1234-123456789abc"
+    },
+    "file": {
+      "name": "Icelandic_Passport_(2019)_-_Biodata_page.jpg",
+      "alias": "my_file_alias",
+      "page_count": 1,
+      "mime_type": "image/jpeg"
+    },
+    "result": {
+      "fields": {
+        "given_names": {
+          "locations": [],
+          "confidence": null,
+          "value": "ÞÆO SPECIMEN"
+        },
+        "surnames": {
+          "locations": [],
+          "confidence": null,
+          "value": "SPECIMEN"
+        },
+        "date_of_birth": {
+          "locations": [],
+          "confidence": null,
+          "value": "1912-12-12"
+        },
+        "place_of_birth": {
+          "locations": [],
+          "confidence": null,
+          "value": "SPECIMEN"
+        },
+        "nationality": {
+          "locations": [],
+          "confidence": null,
+          "value": "ICELANDIC"
+        },
+        "sex": {
+          "locations": [],
+          "confidence": null,
+          "value": "F"
+        },
+        "document_number": {
+          "locations": [],
+          "confidence": null,
+          "value": "A3501291"
+        },
+        "date_of_issue": {
+          "locations": [],
+          "confidence": null,
+          "value": "2019-02-11"
+        },
+        "date_of_expiry": {
+          "locations": [],
+          "confidence": null,
+          "value": "2029-02-04"
+        },
+        "authority": {
+          "locations": [],
+          "confidence": null,
+          "value": "ÞJÓÐSKRÁ ÍSLANDS"
+        },
+        "address": {
+          "locations": [],
+          "confidence": null,
+          "fields": {
+            "street": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            },
+            "city": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            },
+            "state": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            },
+            "postal_code": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            },
+            "country": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            }
+          }
+        },
+        "document_type": {
+          "locations": [],
+          "confidence": null,
+          "value": "Passport"
+        },
+        "mrz": {
+          "locations": [],
+          "confidence": null,
+          "fields": {
+            "line_1": {
+              "locations": [],
+              "confidence": null,
+              "value": "PAISLSPECIMEN<<THAEOE<SPECIMEN<<<<<<<<<<<<<<<<"
+            },
+            "line_2": {
+              "locations": [],
+              "confidence": null,
+              "value": "A3501291<5ISL1212123F2902049121212<1239<<<62"
+            },
+            "line_3": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            }
+          }
+        }
+      },
+      "raw_text": null,
+      "rag": null,
+      "computed_fields": {
+        "is_adult": {
+          "value": true,
+          "error": null
+        },
+        "complete_address": {
+          "value": null,
+          "error": {
+            "code": "input_error",
+            "message": "POSTPROCESSING_INPUT_ERROR: 'address' contains no populated components (street, city, state, postal code, or country)."
+          }
+        },
+        "given_names_list": {
+          "items": [
+            {
+              "value": "ÞÆO"
+            },
+            {
+              "value": "SPECIMEN"
+            }
+          ],
+          "error": null
+        },
+        "holder": {
+          "fields": {
+            "given_names": [
+              "ÞÆO",
+              "SPECIMEN"
+            ],
+            "surnames": "SPECIMEN",
+            "date_of_birth": "1912-12-12"
+          },
+          "error": null
+        },
+        "expiry_year": {
+          "value": 2029,
+          "error": null
+        }
+      }
+    },
+    "active_options": {
+      "raw_text": false,
+      "polygon": false,
+      "confidence": false,
+      "rag": false,
+      "text_context": false,
+      "data_schema": {
+        "replace": false
+      }
+    }
+  }
+}
