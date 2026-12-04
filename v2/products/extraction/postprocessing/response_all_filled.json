@@ -1,0 +1,172 @@
+{
+  "inference": {
+    "id": "b8eaff83-2f29-42eb-b644-4b2fbc7c12e2",
+    "job": {
+      "id": "b8eaff83-2f29-42eb-b644-4b2fbc7c12e2"
+    },
+    "model": {
+      "id": "12345678-1234-1234-1234-123456789abc"
+    },
+    "file": {
+      "name": "1555354532-20190415-licencenew.jpg",
+      "alias": "my_file_alias",
+      "page_count": 1,
+      "mime_type": "image/jpeg"
+    },
+    "result": {
+      "fields": {
+        "given_names": {
+          "locations": [],
+          "confidence": null,
+          "value": "JANE"
+        },
+        "surnames": {
+          "locations": [],
+          "confidence": null,
+          "value": "DOE"
+        },
+        "date_of_birth": {
+          "locations": [],
+          "confidence": null,
+          "value": "1975-11-20"
+        },
+        "place_of_birth": {
+          "locations": [],
+          "confidence": null,
+          "value": null
+        },
+        "nationality": {
+          "locations": [],
+          "confidence": null,
+          "value": "Canadian"
+        },
+        "sex": {
+          "locations": [],
+          "confidence": null,
+          "value": "F"
+        },
+        "document_number": {
+          "locations": [],
+          "confidence": null,
+          "value": "D6101-50707-51120"
+        },
+        "date_of_issue": {
+          "locations": [],
+          "confidence": null,
+          "value": "2019-05-28"
+        },
+        "date_of_expiry": {
+          "locations": [],
+          "confidence": null,
+          "value": "2024-05-28"
+        },
+        "authority": {
+          "locations": [],
+          "confidence": null,
+          "value": null
+        },
+        "address": {
+          "locations": [],
+          "confidence": null,
+          "fields": {
+            "street": {
+              "locations": [],
+              "confidence": null,
+              "value": "123 ANY STREET"
+            },
+            "city": {
+              "locations": [],
+              "confidence": null,
+              "value": "TORONTO"
+            },
+            "state": {
+              "locations": [],
+              "confidence": null,
+              "value": "ON"
+            },
+            "postal_code": {
+              "locations": [],
+              "confidence": null,
+              "value": "MOM OMO"
+            },
+            "country": {
+              "locations": [],
+              "confidence": null,
+              "value": "Canada"
+            }
+          }
+        },
+        "document_type": {
+          "locations": [],
+          "confidence": null,
+          "value": "Driver License"
+        },
+        "mrz": {
+          "locations": [],
+          "confidence": null,
+          "fields": {
+            "line_1": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            },
+            "line_2": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            },
+            "line_3": {
+              "locations": [],
+              "confidence": null,
+              "value": null
+            }
+          }
+        }
+      },
+      "raw_text": null,
+      "rag": null,
+      "computed_fields": {
+        "is_adult": {
+          "value": true,
+          "error": null
+        },
+        "complete_address": {
+          "value": "123 ANY STREET, TORONTO, ON, MOM OMO, Canada",
+          "error": null
+        },
+        "given_names_list": {
+          "items": [
+            {
+              "value": "JANE"
+            }
+          ],
+          "error": null
+        },
+        "holder": {
+          "fields": {
+            "given_names": [
+              "JANE"
+            ],
+            "surnames": "DOE",
+            "date_of_birth": "1975-11-20"
+          },
+          "error": null
+        },
+        "expiry_year": {
+          "value": 2024,
+          "error": null
+        }
+      }
+    },
+    "active_options": {
+      "raw_text": false,
+      "polygon": false,
+      "confidence": false,
+      "rag": false,
+      "text_context": false,
+      "data_schema": {
+        "replace": false
+      }
+    }
+  }
+}
