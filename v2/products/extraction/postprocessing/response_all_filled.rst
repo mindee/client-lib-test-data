@@ -60,5 +60,6 @@ Computed Fields
 :holder:
   :given_names:
     * JANE
-  :surnames:
+  :surnames: DOE
+  :date_of_birth: 1975-11-20
 :expiry_year: 2024
