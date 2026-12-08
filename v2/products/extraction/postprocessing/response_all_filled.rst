@@ -62,4 +62,4 @@ Computed Fields
     * JANE
   :surnames: DOE
   :date_of_birth: 1975-11-20
-:expiry_year: 2024
+:days_valid: -924.0
