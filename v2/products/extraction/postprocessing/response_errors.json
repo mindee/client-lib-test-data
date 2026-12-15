@@ -149,18 +149,14 @@
           "error": null
         },
         "holder": {
-          "fields": {
-            "given_names": [
-              "ÞÆO",
-              "SPECIMEN"
-            ],
-            "surnames": "SPECIMEN",
-            "date_of_birth": "1912-12-12"
-          },
-          "error": null
+          "fields": null,
+          "error": {
+            "code": "computation_failed",
+            "message": "Failed to compute object fields."
+          }
         },
-        "expiry_year": {
-          "value": 2029,
+        "days_valid": {
+          "value": -924,
           "error": null
         }
       }

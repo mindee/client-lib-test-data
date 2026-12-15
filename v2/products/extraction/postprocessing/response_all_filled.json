@@ -18,7 +18,7 @@
         "given_names": {
           "locations": [],
           "confidence": null,
-          "value": "JANE"
+        "value": "JANE MARY"
         },
         "surnames": {
           "locations": [],
@@ -138,6 +138,9 @@
           "items": [
             {
               "value": "JANE"
+            },
+            {
+              "value": "MARY"
             }
           ],
           "error": null
@@ -145,10 +148,15 @@
         "holder": {
           "fields": {
             "given_names": [
-              "JANE"
+              "JANE",
+              "MARY"
             ],
             "surnames": "DOE",
-            "date_of_birth": "1975-11-20"
+            "date_of_birth": "1975-11-20",
+            "age": 51,
+            "details": {
+              "city": "TORONTO"
+            }
           },
           "error": null
         },

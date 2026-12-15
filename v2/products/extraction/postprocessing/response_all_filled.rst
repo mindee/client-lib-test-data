@@ -29,7 +29,7 @@ Data Schema
 
 Fields
 ======
-:given_names: JANE
+:given_names: JANE MARY
 :surnames: DOE
 :date_of_birth: 1975-11-20
 :place_of_birth:
@@ -57,9 +57,14 @@ Computed Fields
 :complete_address: 123 ANY STREET, TORONTO, ON, MOM OMO, Canada
 :given_names_list:
   * JANE
+  * MARY
 :holder:
   :given_names:
     * JANE
+    * MARY
   :surnames: DOE
   :date_of_birth: 1975-11-20
+  :age: 51.0
+  :details:
+    :city: TORONTO
 :days_valid: -924.0
