@@ -133,8 +133,9 @@
         "complete_address": {
           "value": null,
           "error": {
-            "code": "input_error",
-            "message": "POSTPROCESSING_INPUT_ERROR: 'address' contains no populated components (street, city, state, postal code, or country)."
+            "code": "POSTPROC-001",
+            "title": "Postprocessing Input Error",
+            "detail": "The 'address' contains no populated components (street, city, state, postal code, or country)."
           }
         },
         "given_names_list": {
@@ -151,8 +152,9 @@
         "holder": {
           "fields": null,
           "error": {
-            "code": "computation_failed",
-            "message": "Failed to compute object fields."
+            "code": "POSTPROC-002",
+            "title": "Postprocessing Execution Error",
+            "detail": "Failed to compute object fields."
           }
         },
         "days_valid": {
